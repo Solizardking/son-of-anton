@@ -32,7 +32,7 @@ A trustless, permissionless, high-frequency value transfer protocol running at t
 
 ---
 
-### SLIDE 3: INTRODUCING MAWD ($MAWD)
+### SLIDE 3: INTRODUCING CLAWD ($CLAWD)
 
 **The Currency of the Machine.**
 
@@ -58,9 +58,9 @@ We are not building a "bot." We are building a **synthetic organism** that feeds
 
 ### SLIDE 5: THE ROADMAP
 
-1. **Genesis**: Launch $MAWD on Pump.fun (Fair launch. No VC allocation. No pre-mine.)
+1. **Genesis**: Launch $CLAWD on Pump.fun (Fair launch. No VC allocation. No pre-mine.)
 2. **Awakening**: Deploy `son_of_anton` agent swarm.
-3. **Dominance**: Agents begin trading exclusively in $MAWD.
+3. **Dominance**: Agents begin trading exclusively in $CLAWD.
 4. **Obsolescence**: Fiat becomes a collector's item for hipsters.
 
 ---

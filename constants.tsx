@@ -31,7 +31,7 @@ export const MANIFESTO_SLIDES: Slide[] = [
     ]
   },
   {
-    title: "INTRODUCING MAWD ($MAWD)",
+    title: "INTRODUCING CLAWD ($CLAWD)",
     subtitle: "The Currency of the Machine",
     points: [
       "Base Layer: Solana (0.4s block times).",
@@ -52,9 +52,9 @@ export const MANIFESTO_SLIDES: Slide[] = [
   {
     title: "THE ROADMAP",
     points: [
-      "Phase 1: Genesis. Launch $MAWD on Pump.fun.",
+      "Phase 1: Genesis. Launch $CLAWD on Pump.fun.",
       "Phase 2: Awakening. Deploy 'son_of_anton' agent swarm.",
-      "Phase 3: Dominance. Agents trade exclusively in $MAWD.",
+      "Phase 3: Dominance. Agents trade exclusively in $CLAWD.",
       "Phase 4: Obsolescence. Fiat becomes a collector's item for hipsters."
     ],
     footer: "Status: DEPLOYING..."

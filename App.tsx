@@ -530,7 +530,7 @@ const App: React.FC = () => {
                 }
               />
               <StatCard label="Human Trust" value="0.00%" />
-              <StatCard label="Token Supply" value="21B $MAWD" />
+              <StatCard label="Token Supply" value="21B $CLAWD" />
               <StatCard label="Network TPS" value="65,000+" />
               <StatCard label="Active Agents" value="1,024" />
               <StatCard label="Perps Markets" value={anton.booted ? 'LIVE' : '--'} />
