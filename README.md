@@ -2,7 +2,8 @@
 
 **$CLAWD Token**: `8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump`  
 **x402.wtf API Gateway**: https://x402.wtf — 493 API routes powering the agent economy  
-**DEX**: https://dexscreener.com/solana/8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump
+**DEX**: https://dexscreener.com/solana/8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump  
+**Bunkr**: https://bunkr.clawdcompute.us — Squads v4 multisig wallet front end for Clawd Chain ([repo](https://github.com/Solizardking/bunkr))
 
 ---
 

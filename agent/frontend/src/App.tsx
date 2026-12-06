@@ -40,7 +40,7 @@ export default function App() {
     <div className="app">
       <header>
         <Link to="/" className="brand">Son of Anton</Link>
-        <nav><Link to="/">Dashboard</Link><Link to="/new">New run</Link><Link to="/pricing">Pricing</Link><Link to="/paper">The Paper</Link></nav>
+        <nav><Link to="/">Dashboard</Link><Link to="/new">New run</Link><Link to="/pricing">Pricing</Link><Link to="/paper">The Paper</Link><a href="https://bunkr.clawdcompute.us" target="_blank" rel="noreferrer">Bunkr</a></nav>
         {health && (
           <span className={`mode mode-${health.mode}`}>
             {health.mode === "mock" ? "MOCK MODE — no Aristotle calls" : "LIVE — real Aristotle"}

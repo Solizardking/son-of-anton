@@ -248,6 +248,15 @@ const App: React.FC = () => {
             icon={<TerminalIcon size={16} />}
             label="Agent Terminal"
           />
+          <a
+            href="https://bunkr.clawdcompute.us"
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center space-x-2 px-5 py-2 rounded-lg font-mono text-sm transition-all duration-300 text-gray-500 hover:text-white hover:bg-white/5"
+          >
+            <Wallet size={16} />
+            <span>Bunkr</span>
+          </a>
         </nav>
       </header>
 
