@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+var/
+frontend/node_modules/
+frontend/dist/
+target/
+examples/**/target/
+hw/demo_bug/risk_gate.sv
+hw/demo_bug/SPEC.md
+.env
+*.egg-info/
+*.tsbuildinfo
+
+# Go / Ergo build output (do not ignore ergo/cmd/aristotle-ergo/)
+/ergo/aristotle-ergo
+/ergo/bin/
+
+# AWS SAM / CDK
+.aws-sam/
+cdk.out/
+infra/cdk/cdk.out/
+infra/cdk/dist/
+infra/cdk/node_modules/
+infra/cdk/cdk.context.json
+
+# Secret guard (restored 2026-12-05 from the local 2025-11-25 guard file that
+# predated this .gitignore — credentials and env files are never committed;
+# the Aristotle API key lives only in ~/.config/aristotle/credentials.json)
+credentials.json
+.env.*
+*.key
+*.pem

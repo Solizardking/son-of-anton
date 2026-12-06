@@ -95,6 +95,20 @@ Type in the terminal:
 - `shutdown` — disconnect agent
 - Anything else → ask Son of Anton (Claude LLM)
 
+## Verification Agent (`agent/`)
+
+The `agent/` directory holds the Son of Anton formal-verification operator
+agent: it drafts specs for Solana / EVM / Rust / Lean targets, proves them
+prover-first with a local Lean prover, and gates any Harmonic Aristotle
+submission behind a hash-bound spec-approval and confirmation flow, with
+independent local re-verification of results and ACU-metered pricing. See
+[`agent/README.md`](agent/README.md) — including its claim-ceiling section,
+which states exactly what the verification result on record does and does
+not cover. The vault program's canonical source is the standalone
+[son_of_anton_program](https://github.com/Solizardking/son_of_anton_program)
+repo (@ `6739080`); the `son_of_anton_program/` workspace in this repo is a
+copy for the app, not the reference.
+
 ## Run Locally
 
 **Prerequisites:** Node.js
